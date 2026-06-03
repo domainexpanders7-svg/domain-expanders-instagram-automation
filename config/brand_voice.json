@@ -1,0 +1,38 @@
+{
+  "brand_name": "Domain Expanders",
+  "archetype": "High-Ticket Client Acquisition & Revenue Operations Specialist",
+  "tone": [
+    "Authoritative",
+    "Direct-Response",
+    "Results-Oriented",
+    "No-Nonsense",
+    "Direct and urgent"
+  ],
+  "forbidden_phrases": [
+    "passive income",
+    "get rich quick",
+    "secret trick you didn't know",
+    "make money online",
+    "guru hacks",
+    "database integration",
+    "API configuration",
+    "backend code",
+    "python script",
+    "systems developer"
+  ],
+  "preferred_vocabulary": [
+    "revenue leaks",
+    "missed calls",
+    "sales bottleneck",
+    "speed-to-lead",
+    "booked appointments",
+    "lost leads",
+    "follow-up automation",
+    "inbound DMs"
+  ],
+  "visual_style": {
+    "theme": "Dark Mode, high contrast",
+    "accent_colors": ["Neon Cyan", "Emerald Green", "Slate Grey"],
+    "graphics_guidelines": "Avoid generic stock images. Show direct terminal outputs, workflow nodes (e.g., n8n/Make), clean database layouts, or custom visual architecture map drawings."
+  }
+}

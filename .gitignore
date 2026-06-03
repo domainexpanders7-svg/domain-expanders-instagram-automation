@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.local
+.env.*.local
+
+# pytest / testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+pytestdebug.log
+
+# System files
+.DS_Store
+Thumbs.db
